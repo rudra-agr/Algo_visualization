@@ -1,1 +1,1 @@
-# Algo_visualization
+This project is a C program that visualizes the process of sorting algorithms step by step. It helps learners understand how sorting works internally by displaying the intermediate states of the array as the algorithm progresses.
